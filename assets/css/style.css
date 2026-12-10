@@ -125,7 +125,7 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .hero::before { content: ''; position: absolute; width: 620px; height: 620px; left: -230px; bottom: -260px; background: url("../simbolo.svg") center / contain no-repeat; opacity: .05; }
 .hero__media { position: absolute; top: 0; right: 0; bottom: 0; width: 52%; }
 .hero__photo { position: absolute; inset: 0; clip-path: url(#waveDesk); overflow: hidden; }
-.hero__photo img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 22%; animation: heroZoom 2.6s var(--ease) both; }
+.hero__photo img { position: relative; left: 4%; width: 108%; max-width: none; height: 100%; object-fit: cover; object-position: 55% 22%; animation: heroZoom 2.6s var(--ease) both; }
 @keyframes heroZoom { from { transform: scale(1.14); filter: brightness(1.15); } to { transform: scale(1); filter: none; } }
 .hero__ribbon { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; animation: unveil 2.2s .35s var(--ease) both; }
 .hero__ribbon path { fill: none; vector-effect: non-scaling-stroke; }
@@ -146,7 +146,7 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 
 .hero__wrap { position: relative; padding-top: 120px; padding-bottom: 60px; }
 .hero__copy { width: 54%; max-width: 640px; }
-.hero__title { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, .8rem + 4.1vw, 4.7rem); line-height: 1.01; letter-spacing: -.025em; color: var(--espresso); margin-bottom: 26px; }
+.hero__title { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, .8rem + 4.1vw, 4.7rem); line-height: .92; letter-spacing: -.025em; color: var(--espresso); margin-bottom: 26px; }
 .hero__title em { font-style: italic; font-weight: 400; color: var(--brown-2); }
 .js .hero__title .w { display: inline-block; opacity: 0; transform: translateY(.55em) rotate(2deg); filter: blur(8px); animation: word .95s var(--ease) forwards; animation-delay: calc(var(--n) * 70ms + 150ms); }
 @keyframes word { to { opacity: 1; transform: none; filter: blur(0); } }
@@ -338,7 +338,6 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .smile { position: relative; flex: none; width: clamp(250px, 26vw, 340px); aspect-ratio: 3 / 4; overflow: hidden; border-radius: 24px; background: #000; scroll-snap-align: start; }
 .smile img { width: 100%; height: 100%; object-fit: contain; transition: scale .9s var(--ease); }
 .smile:hover img { scale: 1.05; }
-.smile span { position: absolute; left: 12px; bottom: 12px; padding: 7px 14px; border-radius: 99px; background: rgba(23,15,16,.72); backdrop-filter: blur(8px); font-size: 11.5px; font-weight: 500; }
 .smiles__dots { display: none; }
 .smiles__note { margin-top: 28px; font-size: 12px; color: rgba(255,244,232,.55); }
 
@@ -393,8 +392,7 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .insta__handle { font-family: var(--serif); font-style: italic; font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--brown); margin: 18px 0 24px; }
 .polaroids { position: relative; display: flex; justify-content: center; align-items: center; min-height: 440px; }
 .polaroid { flex: none; width: 40%; max-width: 260px; margin-inline: -3%; padding: 10px 10px 14px; background: var(--paper); border-radius: 8px; box-shadow: 0 34px 60px -30px rgba(42,26,21,.55); transition: transform .5s var(--ease), opacity .9s var(--ease), translate .9s var(--ease); }
-.polaroid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
-.polaroid span { display: block; text-align: center; margin-top: 10px; font-family: var(--serif); font-style: italic; font-size: 1.05rem; line-height: 1.2; }
+.polaroid img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 4px; }
 .polaroid--1 { transform: rotate(-8deg) translateY(22px); }
 .polaroid--2 { transform: rotate(2deg) translateY(-18px); z-index: 1; }
 .polaroid--3 { transform: rotate(9deg) translateY(30px); }
@@ -476,10 +474,9 @@ body:has(dialog[open]) { overflow: hidden; }
     padding: 96px max(28px, calc((100% - 440px) / 2)) calc(24px + env(safe-area-inset-bottom));
     background: radial-gradient(90% 50% at 100% 0%, #F1E2D2, transparent 70%), var(--porcelain);
     font-family: var(--serif); font-size: 1.45rem; font-weight: 500; line-height: 1.25; color: var(--espresso);
-    counter-reset: item; visibility: hidden; opacity: 0; transition: opacity .35s, visibility .35s;
+    visibility: hidden; opacity: 0; transition: opacity .35s, visibility .35s;
   }
-  .nav > a:not(.btn) { counter-increment: item; display: flex; align-items: center; gap: 16px; flex: none; padding: 13px 2px; border-bottom: 1px solid var(--line); }
-  .nav > a:not(.btn)::before { content: '0' counter(item); width: 20px; font-family: var(--sans); font-size: 10px; font-weight: 600; letter-spacing: .08em; color: var(--gold); }
+  .nav > a:not(.btn) { display: flex; align-items: center; gap: 16px; flex: none; padding: 13px 2px; border-bottom: 1px solid var(--line); }
   .nav > a:not(.btn)::after { content: '→'; position: static; height: auto; margin-left: auto; background: none; transform: none; font-family: var(--sans); font-size: 13px; color: var(--gold); opacity: .55; }
   .nav > a.is-current:not(.btn) { font-style: italic; color: var(--brown); }
   .nav > a.is-current:not(.btn)::after { opacity: 1; }
@@ -519,7 +516,7 @@ body:has(dialog[open]) { overflow: hidden; }
   .hero { display: block; min-height: 0; }
   .hero__media { position: relative; width: 100%; height: min(66svh, 600px); min-height: 400px; }
   .hero__photo { clip-path: url(#waveMob); }
-  .hero__photo img { object-position: 55% 25%; }
+  .hero__photo img { left: 0; width: 100%; object-position: 55% 25%; }
   .hero__ribbon--desk { display: none; }
   .hero__ribbon--mob { display: block; }
   .hero__badge { left: auto; right: 14px; bottom: 6%; padding: 10px 18px 10px 11px; }
@@ -564,7 +561,6 @@ body:has(dialog[open]) { overflow: hidden; }
   .smiles__dots button.is-on::before { width: 20px; background: var(--gold-2); }
   .polaroids { min-height: 320px; }
   .polaroid { width: 40%; padding: 6px 6px 8px; }
-  .polaroid span { font-size: .85rem; }
   .map { min-height: 340px; }
   .footer { padding-bottom: 110px; }
   .footer__grid { grid-template-columns: 1fr; }
