@@ -1,0 +1,28 @@
+{
+  "specVersion": "1.0",
+  "host": "drasuelenkuchnir.com.br",
+  "entries": [
+    {
+      "identifier": "urn:air:drasuelenkuchnir.com.br:site/llms",
+      "displayName": "Dra. Suelen Kuchnir – resumo do consultório (llms.txt)",
+      "description": "Resumo do consultório odontológico no Água Verde, Curitiba: contato, tratamentos, horário estendido até as 21h30 e perguntas frequentes.",
+      "type": "text/plain",
+      "url": "https://drasuelenkuchnir.com.br/llms.txt",
+      "representativeQueries": [
+        "dentista com atendimento à noite em Curitiba",
+        "dentista de urgência no Água Verde",
+        "como entrar em contato com a Dra. Suelen Kuchnir"
+      ]
+    },
+    {
+      "identifier": "urn:air:drasuelenkuchnir.com.br:site/sitemap",
+      "displayName": "Dra. Suelen Kuchnir – sitemap",
+      "type": "application/xml",
+      "url": "https://drasuelenkuchnir.com.br/sitemap.xml",
+      "representativeQueries": [
+        "páginas do site da Dra. Suelen Kuchnir",
+        "tratamentos odontológicos oferecidos no Água Verde"
+      ]
+    }
+  ]
+}

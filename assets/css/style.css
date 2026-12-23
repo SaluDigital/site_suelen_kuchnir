@@ -9,14 +9,14 @@
   --linen: #F1E7DE;
   --sand: #E4D3C4;
   --brown: #694B41;
-  --brown-2: #8A675A;
+  --brown-2: #7A5A4D;
   --espresso: #2A1A15;
   --night: #170F10;
   --gold: #C39A6B;
   --gold-2: #E6CBA3;
   --terra: #A0522F;
   --ink: #332722;
-  --muted: #74655E;
+  --muted: #65574F;
   --line: rgba(105, 75, 65, .16);
 
   --serif: 'Cormorant Garamond', Georgia, serif;
@@ -150,7 +150,7 @@ section[id]:not(.hero) { scroll-margin-top: calc(28px - var(--space)); }
 .hero__copy { width: 54%; max-width: 640px; }
 .hero__title { font-family: var(--serif); font-weight: 500; font-size: clamp(2.6rem, .8rem + 4.1vw, 4.7rem); line-height: .92; letter-spacing: -.025em; color: var(--espresso); margin-bottom: 26px; }
 .hero__title em { font-style: italic; font-weight: 400; color: var(--brown-2); }
-.js .hero__title .w { display: inline-block; opacity: 0; transform: translateY(.55em) rotate(2deg); filter: blur(8px); animation: word .95s var(--ease) forwards; animation-delay: calc(var(--n) * 70ms + 150ms); }
+.js .hero__title .w { display: inline-block; opacity: 0; transform: translateY(.55em) rotate(2deg); filter: blur(8px); animation: word .6s var(--ease) forwards; animation-delay: calc(var(--n) * 40ms); }
 @keyframes word { to { opacity: 1; transform: none; filter: blur(0); } }
 .hero__sub { font-size: 1.06rem; font-weight: 300; color: var(--muted); max-width: 47ch; margin-bottom: 34px; }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; }
@@ -163,8 +163,8 @@ section[id]:not(.hero) { scroll-margin-top: calc(28px - var(--space)); }
 .stars { display: inline-flex; gap: 2px; color: #E9A93A; }
 .stars svg { width: 14px; height: 14px; }
 .stars--lg svg { width: 22px; height: 22px; }
-.rise { animation: rise 1s var(--ease) .7s both; }
-.rise--2 { animation-delay: .85s; } .rise--3 { animation-delay: 1s; } .rise--4 { animation-delay: 1.15s; }
+.rise { animation: rise .7s var(--ease) .15s both; }
+.rise--2 { animation-delay: .25s; } .rise--3 { animation-delay: .35s; } .rise--4 { animation-delay: .45s; }
 @keyframes rise { from { opacity: 0; transform: translateY(22px); } }
 
 /* ---------- 02 Necessidades ---------- */
@@ -207,7 +207,7 @@ section[id]:not(.hero) { scroll-margin-top: calc(28px - var(--space)); }
 .card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(240px circle at var(--mx, 50%) var(--my, 0%), rgba(230,203,163,.45), transparent 70%); opacity: 0; transition: opacity .4s; }
 .card:hover::before { opacity: 1; }
 .card > * { position: relative; }
-.card__num { font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--gold); }
+.card__num { font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--brown-2); }
 .card__icon { display: grid; place-items: center; width: 82px; height: 82px; margin: 14px 0 20px; border-radius: 50%; background: var(--linen); color: var(--brown); transition: background-color .4s, color .4s, rotate .6s var(--ease); }
 .card__icon svg { width: 42px; height: 42px; fill: currentColor; }
 .card:hover .card__icon { background: var(--brown); color: var(--gold-2); rotate: -6deg; }

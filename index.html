@@ -5,11 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
   <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-MD5GBC8T');</script>
+  <script>
+  window.dataLayer = window.dataLayer || [];
+  (function(w,d,l,i){var done=false;function load(){if(done)return;done=true;
+  ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.removeEventListener(e,load)});
+  w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});
+  var j=d.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;d.head.appendChild(j);}
+  ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){w.addEventListener(e,load,{once:true,passive:true})});
+  w.addEventListener('load',function(){setTimeout(load,4000)});
+  })(window,document,'dataLayer','GTM-MD5GBC8T');
+  </script>
   <!-- End Google Tag Manager -->
 
   <script>document.documentElement.className = 'js';</script>
@@ -46,11 +51,13 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="ard" href="/.well-known/ard.json">
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/montserrat-var.woff2" crossorigin>
   <link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-400-500-600.woff2" crossorigin>
   <link rel="dns-prefetch" href="https://plugin.sellbot.tech">
+  <link rel="preconnect" href="https://www.googletagmanager.com">
   <link rel="preload" as="image" type="image/webp" href="assets/img/hero-dra-suelen.webp" imagesrcset="assets/img/hero-dra-suelen-600.webp 600w, assets/img/hero-dra-suelen.webp 960w" imagesizes="(max-width: 900px) 100vw, 52vw">
-  <link rel="stylesheet" href="assets/css/style.min.css?v=20261223">
+  <link rel="stylesheet" href="assets/css/style.min.css?v=20261224">
 
   <script type="application/ld+json">
   {
@@ -232,7 +239,7 @@
           <div class="hero__proof rise rise--4">
             <a href="#avaliacoes" class="proof">
               <svg class="proof__g"><use href="#i-google"/></svg>
-              <span><span class="stars" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><small><strong>5,0</strong> no Google</small></span>
+              <span><span class="stars" role="img" aria-label="5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><small><strong>5,0</strong> no Google</small></span>
             </a>
             <span class="proof__sep" aria-hidden="true"></span>
             <p class="proof__doc"><strong>Dra. Suelen Kuchnir</strong><small>Cirurgiã-dentista · CRO-PR 39294</small></p>
@@ -444,7 +451,7 @@
           </div>
         </div>
 
-        <div class="clock" data-clock aria-label="Relógio marcando 21h30">
+        <div class="clock" data-clock role="img" aria-label="Relógio marcando 21h30">
           <svg viewBox="0 0 400 400" aria-hidden="true">
             <circle class="clock__ring" cx="200" cy="200" r="186"/>
             <circle class="clock__ticks" cx="200" cy="200" r="168" pathLength="60"/>
@@ -540,12 +547,12 @@
           <p class="kicker" data-reveal>Diferenciais</p>
           <h2 class="title" data-reveal>Uma odontologia que respeita <em>você e sua rotina</em></h2>
           <div class="diffs__photo" aria-hidden="true">
-            <img class="is-on" src="assets/img/consultorio-3.webp" alt="" loading="lazy">
-            <img src="assets/img/consultorio-1.webp" alt="" loading="lazy">
-            <img src="assets/img/consultorio-5.webp" alt="" loading="lazy">
-            <img src="assets/img/sobre-consultorio.webp" alt="" loading="lazy">
-            <img src="assets/img/sobre-dra-suelen.webp" alt="" loading="lazy">
-            <img src="assets/img/consultorio-2.webp" alt="" loading="lazy">
+            <img class="is-on" src="assets/img/consultorio-3.webp" alt="" width="900" height="1200" loading="lazy">
+            <img src="assets/img/consultorio-1.webp" alt="" width="900" height="1200" loading="lazy">
+            <img src="assets/img/consultorio-5.webp" alt="" width="900" height="1200" loading="lazy">
+            <img src="assets/img/sobre-consultorio.webp" alt="" width="500" height="500" loading="lazy">
+            <img src="assets/img/sobre-dra-suelen.webp" alt="" width="800" height="1000" loading="lazy">
+            <img src="assets/img/consultorio-2.webp" alt="" width="900" height="1200" loading="lazy">
           </div>
         </div>
 
@@ -575,7 +582,7 @@
         </header>
       </div>
 
-      <div class="smiles__track" data-gallery tabindex="0" aria-label="Galeria de antes e depois">
+      <div class="smiles__track" data-gallery tabindex="0" role="region" aria-label="Galeria de antes e depois">
         <button type="button" class="smile" data-full="assets/img/sorriso-2.webp"><img src="assets/img/sorriso-2.webp" alt="Antes e depois: reabilitação estética do sorriso" width="900" height="769" loading="lazy"></button>
         <button type="button" class="smile" data-full="assets/img/sorriso-1.webp"><img src="assets/img/sorriso-1.webp" alt="Antes e depois: transformação do sorriso" width="900" height="1600" loading="lazy"></button>
         <button type="button" class="smile" data-full="assets/img/sorriso-6.webp"><img src="assets/img/sorriso-6.webp" alt="Antes e depois: reabilitação oral" width="900" height="882" loading="lazy"></button>
@@ -602,7 +609,7 @@
         <div class="score" data-reveal>
           <span class="score__value">5,0</span>
           <span class="score__meta">
-            <span class="stars stars--lg" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <span class="stars stars--lg" role="img" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
             <span><svg class="score__g"><use href="#i-google"/></svg> Nota média no Google</span>
           </span>
         </div>
@@ -684,7 +691,7 @@
           <p class="insta__handle" data-reveal>@dra.suelenkuchnir</p>
           <a href="https://www.instagram.com/dra.suelenkuchnir/" target="_blank" rel="noopener" class="btn btn--primary btn--lg" data-track="instagram" data-cta="instagram" data-reveal data-magnetic><svg class="i"><use href="#i-instagram"/></svg> Acompanhe nosso Instagram</a>
         </div>
-        <div class="polaroids" aria-label="Fotos da Dra. Suelen e do consultório">
+        <div class="polaroids" role="group" aria-label="Fotos da Dra. Suelen e do consultório">
           <a href="https://www.instagram.com/dra.suelenkuchnir/" target="_blank" rel="noopener" class="polaroid polaroid--1" data-track="instagram" data-cta="instagram-foto" data-reveal><img src="assets/img/insta1.webp" alt="Dra. Suelen Kuchnir: carvão a gente usa no churrasco e não no dente" width="600" height="800" loading="lazy"></a>
           <a href="https://www.instagram.com/dra.suelenkuchnir/" target="_blank" rel="noopener" class="polaroid polaroid--2" data-track="instagram" data-cta="instagram-foto" data-reveal><img src="assets/img/insta2.webp" alt="Consultório com tablet e café: Jesus faz milagres, sua pasta clareadora não" width="600" height="800" loading="lazy"></a>
           <a href="https://www.instagram.com/dra.suelenkuchnir/" target="_blank" rel="noopener" class="polaroid polaroid--3" data-track="instagram" data-cta="instagram-foto" data-reveal><img src="assets/img/insta3.webp" alt="Dra. Suelen Kuchnir na academia: se a sua pasta de dente promete milagres, desconfie" width="600" height="800" loading="lazy"></a>
@@ -733,15 +740,15 @@
           <img src="assets/logo-branco.svg" alt="Dra. Suelen Kuchnir – Cirurgiã-dentista" width="180" height="112" loading="lazy">
         </div>
         <div>
-          <h4>Responsável técnica</h4>
+          <h3>Responsável técnica</h3>
           <p>Dra. Suelen Kuchnir<br>Cirurgiã-dentista<br>CRO-PR 39294</p>
         </div>
         <div>
-          <h4>Navegue</h4>
+          <h3>Navegue</h3>
           <ul><li><a href="#sobre">Sobre a doutora</a></li><li><a href="#tratamentos">Tratamentos</a></li><li><a href="#urgencias">Urgências odontológicas</a></li><li><a href="#blog">Blog</a></li><li><a href="#contato">Contato</a></li></ul>
         </div>
         <div>
-          <h4>Consultório</h4>
+          <h3>Consultório</h3>
           <p>Rua Acyr Guimarães, 436, Sala 1002<br>Água Verde, Curitiba – PR<br>CEP 80240-230<br>Atendimento até as 21h30</p>
         </div>
       </div>
@@ -776,7 +783,7 @@
   <dialog class="lightbox" id="lightbox" aria-label="Foto ampliada">
     <button class="lightbox__close" type="button" aria-label="Fechar">&times;</button>
     <button class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Foto anterior"><svg class="i"><use href="#i-left"/></svg></button>
-    <img class="lightbox__img" alt="">
+    <img class="lightbox__img" alt="" width="900" height="1200">
     <button class="lightbox__nav lightbox__nav--next" type="button" aria-label="Próxima foto"><svg class="i"><use href="#i-right"/></svg></button>
   </dialog>
 
@@ -793,8 +800,14 @@
     <button type="button" class="btn btn--primary btn--sm" id="cookieOk">Entendi</button>
   </div>
 
-  <script src="assets/js/main.min.js?v=20261223" defer></script>
+  <script src="assets/js/main.min.js?v=20261224" defer></script>
   <!-- Sellbot -->
-  <script src="https://plugin.sellbot.tech/v3/embed.min.js" defer></script>
+  <script>
+  (function(){var done=false;function load(){if(done)return;done=true;
+  ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,load)});
+  var j=document.createElement('script');j.src='https://plugin.sellbot.tech/v3/embed.min.js';j.defer=true;document.body.appendChild(j);}
+  ['scroll','pointerdown','keydown','touchstart'].forEach(function(e){addEventListener(e,load,{once:true,passive:true})});
+  addEventListener('load',function(){setTimeout(load,4000)});})();
+  </script>
 </body>
 </html>

@@ -2,6 +2,12 @@
 
 > Consultório odontológico no bairro Água Verde, em Curitiba (PR), com atendimento humanizado, urgências odontológicas e horário estendido até as 21h30, mediante disponibilidade.
 
+## Páginas principais
+- [Página inicial](https://drasuelenkuchnir.com.br/): apresentação da Dra. Suelen, tratamentos, urgências, avaliações, perguntas frequentes e contato
+- [Tratamentos](https://drasuelenkuchnir.com.br/#tratamentos): urgências, clínica geral, limpeza, restaurações, clareamento, lentes, próteses e extrações
+- [Urgências odontológicas](https://drasuelenkuchnir.com.br/#urgencias): atendimento em horário estendido até as 21h30
+- [Política de privacidade](https://drasuelenkuchnir.com.br/politica-de-privacidade.html): tratamento de dados e cookies
+
 ## Contato
 - Endereço: Rua Acyr Guimarães, 436, Sala 1002 – Água Verde, Curitiba – PR, CEP 80240-230
 - WhatsApp: (41) 98434-1556
