@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /politica-de-privacidade.html
 
 Sitemap: https://drasuelenkuchnir.com.br/sitemap.xml
