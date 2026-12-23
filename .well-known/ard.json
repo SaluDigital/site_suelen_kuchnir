@@ -1,6 +1,10 @@
 {
   "specVersion": "1.0",
-  "host": "drasuelenkuchnir.com.br",
+  "host": {
+    "displayName": "Dra. Suelen Kuchnir – Cirurgiã-dentista",
+    "identifier": "drasuelenkuchnir.com.br",
+    "documentationUrl": "https://drasuelenkuchnir.com.br/llms.txt"
+  },
   "entries": [
     {
       "identifier": "urn:air:drasuelenkuchnir.com.br:site/llms",
